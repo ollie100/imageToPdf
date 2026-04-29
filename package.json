@@ -1,0 +1,15 @@
+{
+  "name": "jpgtopdf",
+  "version": "1.0.0",
+  "description": "一款简洁优雅的网页应用，可将多张本地图片批量合并为一个 PDF 文件。",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
